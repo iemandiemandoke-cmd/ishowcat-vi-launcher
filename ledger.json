@@ -1,0 +1,47 @@
+{
+  "source": "https://servat-gta-vi-launcher-v2.xshe.workers.dev/#accueil",
+  "capabilities": [
+    {
+      "capability": "home-page",
+      "source": "Published HTML, CSS, JavaScript and screenshot",
+      "outcome": "Rebuild locally with the original section order, content, styling and interactions",
+      "status": "complete",
+      "next_action": "None"
+    },
+    {
+      "capability": "media-and-fonts",
+      "source": "Original /media asset URLs",
+      "outcome": "Original logo and videos render from their public URLs; the original Archivo font is served locally because the source blocks cross-origin font loading.",
+      "status": "complete",
+      "next_action": "None"
+    },
+    {
+      "capability": "authentication-and-account",
+      "source": "Login/register modal and /compte links",
+      "outcome": "Frontend-only demo for the first build; no real account is created",
+      "status": "demo",
+      "next_action": "Connect Lovable Cloud in a later build if requested"
+    },
+    {
+      "capability": "launcher-download",
+      "source": "Login-gated /download link",
+      "outcome": "Frontend-only demo; no download is reported as successful",
+      "status": "demo",
+      "next_action": "Connect the real installer and account flow later"
+    },
+    {
+      "capability": "live-statistics",
+      "source": "Home page counters and online player count",
+      "outcome": "Use the observed values as static example content",
+      "status": "demo",
+      "next_action": "Connect live statistics later if requested"
+    },
+    {
+      "capability": "verification",
+      "source": "Vitest and Python Playwright against the running app",
+      "outcome": "Eight tests pass; desktop, mobile, account deep link, demo registration, original media, and section scrolling verified.",
+      "status": "complete",
+      "next_action": "None"
+    }
+  ]
+}
